@@ -1,0 +1,13 @@
+name = "SuNa"
+author = "Nada"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b3c35c0266852a905a15cf216e35c6c90b04404cd63cfecfc23bf564bd9d2ffa"
+
+[versions]
+forge = "47.4.0"
+minecraft = "1.20.1"
